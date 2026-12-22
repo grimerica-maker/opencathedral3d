@@ -1,4 +1,4 @@
-// Puts the small web versions and thumbnails in public/m. Uses the local file store when there is one, otherwise the GitHub releases. Every file is checked against its SHA-256.
+// Puts the small web versions and thumbnails in public/m. Uses the local file store when there is one, otherwise the repository's files branch. Every file is checked against its SHA-256.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 const { base } = JSON.parse(fs.readFileSync('data/release.json', 'utf8')), models = JSON.parse(fs.readFileSync('data/models.json', 'utf8'));
 const store = process.env.OC3D_BLOBS ?? path.join('..', 'data', 'blobs'), out = 'public/m'; fs.mkdirSync(out, { recursive: true });

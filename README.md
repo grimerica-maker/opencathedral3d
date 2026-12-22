@@ -43,9 +43,11 @@ Tests: `cd pipeline && OC3D_SITE=http://localhost:3000 python -m pytest`
 
 ## Where the files are
 
-Each model has its own [release](https://github.com/grimerica-maker/opencathedral3d/releases), named after its id, with the original file, every converted format and the credit line. `web/data/release.json` holds the address. The site build copies the small web versions into `web/public/m` and checks each one against its SHA-256. `python -m oc3d.release` uploads new or changed files.
+The [`files` branch](https://github.com/grimerica-maker/opencathedral3d/tree/files) has one folder per model: the light web versions, a full GLB where it is under 95 MB, LAZ for point clouds and a `CREDIT.txt`. `web/data/release.json` says where it is and which formats are hosted, and the site only offers those. The site build copies the web versions into `web/public/m` and checks each one against its SHA-256. `python -m oc3d.publish` writes the branch.
 
-Each model keeps its creator's licence, shown on its page and in its release. Reuse needs the credit line given there.
+The pipeline also makes glTF, FBX, OBJ, USDZ, STL, PLY, Blender, LAS and E57. They total about 16 GB with the originals, so they aren't hosted yet.
+
+Each model keeps its creator's licence, shown on its page and in its folder. Reuse needs the credit line given there.
 
 ## Publishing rules
 

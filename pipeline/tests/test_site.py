@@ -36,14 +36,17 @@ def test_ranges_and_download_name():
     r = get(u, headers={"Range": "bytes=0-3"}); assert r.status_code == 206 and r.content == b"glTF"
     assert get(u, headers={"Range": "bytes=-4"}).content == get(u).content[-4:]
 
-def test_downloads_go_to_the_models_release():
+def test_downloads_point_at_the_files_branch():
+    n = 0
     for m in get("/api/v1/models").json()["items"]:
+        assert not [f for f in m["files"] if f["role"] == "original"] and m["original"]["page"].startswith("https://")
         for f in m["files"]:
-            if f["role"] in ("export", "original"):
-                r = get("/" + f["url"].split("/", 3)[3], allow_redirects=False)
-                assert r.status_code == 302 and r.headers["location"] == f"https://github.com/grimerica-maker/opencathedral3d/releases/download/{m['id']}/{f['name']}"
+            if f["role"] == "export":
+                r = get("/" + f["url"].split("/", 3)[3], allow_redirects=False); n += 1
+                assert r.status_code == 302 and r.headers["location"] == f"https://raw.githubusercontent.com/grimerica-maker/opencathedral3d/files/{m['id']}/{f['name']}" and f["bytes"] <= 95e6
+    assert n > 60
 
 def test_bulk_script(tmp_path):
-    t = get("/api/v1/manifest?format=glb&as=sh").text; assert t.count("curl ") == len(get("/api/v1/models").json()["items"]) and "ATTRIBUTION" in t
+    t = get("/api/v1/manifest?format=glb&as=sh").text; assert t.count("curl ") == get("/api/v1/manifest?format=glb").json()["total"] >= 60 and "ATTRIBUTION" in t
     (tmp_path / "s.sh").write_text(t); assert os.system(f"sh -n {tmp_path}/s.sh") == 0
-    assert get("/api/v1/manifest?format=fbx").json()["total"] >= 19
+    assert get("/api/v1/manifest?format=web").json()["total"] == len(get("/api/v1/models").json()["items"])

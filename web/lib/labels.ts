@@ -9,7 +9,7 @@ export const COVERAGE: Record<string, { label: string; colour: string; what: str
 };
 export const BASIS: Record<string, string> = { measured: 'Captured from the real building', modelled: 'Modelled by a person', ai_assisted: 'AI-assisted' };
 export const STATE: Record<string, string> = { existing: 'Standing', former: 'Former cathedral', ruined: 'Ruined', destroyed: 'Destroyed' };
-export const FORMAT: Record<string, [string, string]> = { original: ['Original file', 'Exactly as published at the source'], glb: ['GLB', 'Web, Unity, Godot'], gltf: ['glTF', 'Separate textures, zipped'], fbx: ['FBX', 'Unreal, Unity, Maya'], obj: ['OBJ', 'With textures, zipped'], usdz: ['USDZ', 'Apple AR, USD tools'], stl: ['STL', '3D printing'], ply: ['PLY', 'Research tools'], blend: ['Blender', '.blend, textures packed'], las: ['LAS', 'Point cloud'], laz: ['LAZ', 'Compressed point cloud'], e57: ['E57', 'Survey point cloud'] };
+export const FORMAT: Record<string, [string, string]> = { web: ['Light GLB', 'Compressed for websites'], glb: ['GLB', 'Blender, Unity, Godot, Unreal'], gltf: ['glTF', 'Separate textures, zipped'], fbx: ['FBX', 'Unreal, Unity, Maya'], obj: ['OBJ', 'With textures, zipped'], usdz: ['USDZ', 'Apple AR, USD tools'], stl: ['STL', '3D printing'], ply: ['PLY', 'Research tools'], blend: ['Blender', '.blend, textures packed'], las: ['LAS', 'Point cloud'], laz: ['LAZ', 'Compressed point cloud'], e57: ['E57', 'Survey point cloud'] };
 export const mb = (n: number) => n < 1e6 ? Math.max(1, Math.round(n / 1e3)) + ' KB' : (n / 1e6).toFixed(n < 1e7 ? 1 : 0) + ' MB';
 export const num = (n: number) => n.toLocaleString('en-CA');
 export const onSite = (role: string) => /^(lod|thumb)/.test(role);
