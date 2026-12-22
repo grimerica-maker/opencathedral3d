@@ -1,5 +1,5 @@
 {
- "status": "proposed, not downloaded",
+ "status": "downloaded and published 21 December 2026, except the Brixen exterior: it is a painted miniature, not the building",
  "sketchfab": {
   "interior": [
    {
@@ -131,6 +131,6 @@
    "Ely choir C1-C9": 735,
    "Wells nave C11-C20": 488
   },
-  "untested": "whether neighbouring bays share one coordinate system"
+  "untested": "Sections share one coordinate system. Those joined so far cover vaults only."
  }
 }

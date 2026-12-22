@@ -72,6 +72,7 @@ EXTRA = [
     dict(id="Q56148505", name="Cathedral of Panagia Portaitissa of Iberia (Makhata)", country="GE", lat=41.71406, lon=44.84104, inception=2019, commons="Makhata Cathedral, Tbilisi", enwiki="Cathedral_of_Panagia_Portaitissa_of_Iberia", tradition="Orthodox", source="Wikidata (CC0)"),
     dict(id="Q3047420", name="Old Cathedral of Salamanca", country="ES", lat=40.96045, lon=-5.66646, inception=1200, commons="Catedral Vieja de Salamanca", enwiki="Old_Cathedral_of_Salamanca", tradition="Catholic", source="Wikidata (CC0)"),
     dict(id="Q605621", name="Cathedral of San Vicente, Roda de Isábena", country="ES", lat=42.29149, lon=0.52834, inception=956, commons="Cathedral of Roda de Isábena", enwiki="Roda_de_Isábena_Cathedral", tradition="Catholic", state="former", source="Wikidata (CC0)"),
+    dict(id="Q601540", name="Magnus Cathedral, Kirkjubøur", country="FO", lat=61.9553, lon=-6.7917, inception=1300, commons=None, enwiki=None, tradition="Catholic", state="ruined", source="Wikidata (CC0)"),
     dict(id="oc-pskov-st-john-baptist", name="St John the Baptist Cathedral, Pskov", country="RU", tradition="Orthodox", source="Model description; no Wikidata match yet"),
     dict(id="oc-pryluky-holy-nativity", name="Cathedral of the Holy Nativity, Pryluky", country="UA", tradition="Orthodox", source="Model description; no Wikidata match yet"),
 ]

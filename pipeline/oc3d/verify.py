@@ -39,8 +39,17 @@ def read(fmt, path, tmp):
         import pye57; d = pye57.E57(path).read_scan_raw(0); return np.column_stack([d["cartesianX"], d["cartesianY"], d["cartesianZ"]]), len(d["cartesianX"])
 
 if __name__ == "__main__":
+    if len(sys.argv) < 2:   # one process per model keeps memory low
+        import subprocess
+        with connect() as c: ids = [r["id"] for r in c.execute("SELECT id FROM asset ORDER BY id")]
+        done = [subprocess.run([sys.executable, "-m", "oc3d.verify", i], capture_output=True, text=True) for i in ids]
+        for i, r in zip(ids, done):
+            for l in r.stdout.splitlines():
+                if l.startswith(("MISMATCH", "FAILED")): print(l)
+            if "exports verified" not in r.stdout: print("CRASHED", i, r.returncode)
+        print(sum(int(r.stdout.split(" exports verified")[0].split()[-1]) for r in done if "exports verified" in r.stdout), "exports verified across", len(ids), "models,", sum(r.returncode != 0 for r in done), "models with problems"); sys.exit(any(r.returncode for r in done))
     bad = ok = 0
-    with connect() as c: rows = c.execute("SELECT f.*, a.stats FROM asset_file f JOIN asset a ON a.id=f.asset_id WHERE role='export' ORDER BY asset_id, format").fetchall()
+    with connect() as c: rows = c.execute("SELECT f.*, a.stats FROM asset_file f JOIN asset a ON a.id=f.asset_id WHERE role='export' AND asset_id = ANY(%s) ORDER BY asset_id, format", (sys.argv[1:],)).fetchall()
     for r in rows:
         with tempfile.TemporaryDirectory() as t:
             p = os.path.join(t, r["filename"]); os.symlink(os.path.join(storage.ROOT, storage.key(r["sha256"])), p)
