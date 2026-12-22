@@ -1,0 +1,3 @@
+import Link from 'next/link'; import { cathedral, country, type Model } from '@/lib/data'; import { file } from '@/lib/labels';
+export const place = (m: Model) => { const c = cathedral(m.cathedral_id)!; return country(c.country); };
+export default function Card({ m }: { m: Model }) { const c = cathedral(m.cathedral_id)!; return <Link className="card" href={`/models/${m.id}`}><img src={file(m.files.find(f => f.role === 'thumbnail')!)} alt="" width={1200} height={900} loading="lazy" /><h3>{c.name}</h3>{m.walk && <span className="tag">Walk inside</span>}<p className="small mute">{country(c.country)}. {m.part}.</p><p className="small mute">{m.creator}, {m.licence_name}</p></Link>; }

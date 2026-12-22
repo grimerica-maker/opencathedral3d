@@ -1,0 +1,4 @@
+import Card, { place } from '@/components/Card'; import Library from '@/components/Library'; import { cathedral, models } from '@/lib/data';
+export const metadata = { title: 'Models' };
+export default function P() { const all = models(); return <section className="wrap sec"><h1>Models</h1><p className="mute" style={{ marginTop: 10 }}>All of these allow commercial use and changes, as long as you credit the creator. CC BY-SA models also ask you to share changes under the same licence.</p>
+  <Library rows={all.map(m => ({ id: m.id, text: [m.title, cathedral(m.cathedral_id)!.name, place(m), m.creator, m.part].join(' '), licence: m.licence_name, basis: m.geometry_basis, view: m.view, whole: /^(Whole|Interior:)/.test(m.part), walk: !!m.walk }))} cards={Object.fromEntries(all.map(m => [m.id, <Card key={m.id} m={m} />]))} /></section>; }

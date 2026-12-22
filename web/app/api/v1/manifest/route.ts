@@ -1,0 +1,9 @@
+import { models } from '@/lib/data'; import { abs, json } from '@/lib/api'; import { file } from '@/lib/labels';
+// Bulk download: one list of files, as JSON, CSV or a ready-to-run shell script that verifies every checksum.
+export async function GET(req: Request) { const u = new URL(req.url), fmt = u.searchParams.get('format') ?? 'glb', as = u.searchParams.get('as') ?? 'json', lic = u.searchParams.get('licence');
+  const rows = models().filter(m => !lic || m.rights === lic).flatMap(m => m.files.filter(f => fmt === 'all' ? f.role !== 'thumbnail' : fmt === 'original' ? f.role === 'original' : f.role === 'export' && f.format === fmt).map(f => ({ model: m.id, name: f.name, format: f.role === 'original' ? 'original' : f.format, bytes: f.bytes, sha256: f.sha256, url: abs(u, file(f)), licence: m.licence_name, attribution: m.attribution })));
+  if (as === 'json') return json({ total: rows.length, bytes: rows.reduce((a, r) => a + r.bytes, 0), files: rows });
+  const h = { 'access-control-allow-origin': '*', 'content-type': as === 'csv' ? 'text/csv; charset=utf-8' : 'text/x-shellscript; charset=utf-8', 'content-disposition': `attachment; filename="opencathedral3d-${fmt.replace(/\W/g, '')}.${as === 'csv' ? 'csv' : 'sh'}"` };
+  if (as === 'csv') return new Response(['model,name,format,bytes,sha256,url,licence,attribution', ...rows.map(r => Object.values(r).map(v => `"${String(v).replace(/"/g, '""')}"`).join(','))].join('\n'), { headers: h });
+  const q = (s: string) => `'${s.replace(/'/g, `'\\''`)}'`;
+  return new Response(['#!/bin/sh', '# OpenCathedral3D bulk download. Keep ATTRIBUTION.txt with the files: the licences require credit.', 'set -eu', 'mkdir -p opencathedral3d && cd opencathedral3d', ...rows.map(r => `curl -fL --retry 3 -C - -o ${q(r.name)} ${q(r.url)} && echo ${q(`${r.sha256}  ${r.name}`)} | sha256sum -c -`), `cat > ATTRIBUTION.txt <<'EOF'\n${[...new Set(rows.map(r => r.attribution))].join('\n')}\nEOF`, ''].join('\n'), { headers: h }); }

@@ -1,0 +1,7 @@
+// node walk.mjs <jobs.json> : [{file,out,shots:[[eye],az,pitch,fov,pointsize]}]
+import { chromium } from 'playwright-core'; import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
+const jobs = JSON.parse(fs.readFileSync(process.argv[2])), here = import.meta.dirname, types = { '.html': 'text/html', '.js': 'text/javascript', '.wasm': 'application/wasm' };
+const srv = http.createServer((q, s) => { const m = q.url.match(/^\/m\/(\d+)$/), f = m ? jobs[+m[1]].file : path.join(here, path.normalize(q.url.split('?')[0])); if (!fs.existsSync(f)) { s.writeHead(404); return s.end(); } s.writeHead(200, { 'content-type': m ? 'model/gltf-binary' : types[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(s); }).listen(0);
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
+for (const [i, j] of jobs.entries()) { const p = await b.newPage({ viewport: { width: 1200, height: 900 } }); await p.goto(`http://localhost:${srv.address().port}/walk.html`); await p.waitForFunction('window.ready'); await p.evaluate(u => window.load(u), '/m/' + i); for (const [k, s] of j.shots.entries()) { const d = await p.evaluate(a => window.fp(...a), s); fs.writeFileSync(`${j.out}_${k}.jpg`, Buffer.from(d.split(',')[1], 'base64')); } await p.close(); }
+await b.close(); srv.close();

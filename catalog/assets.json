@@ -1,0 +1,827 @@
+[
+ {
+  "id": "svetitskhoveli",
+  "cathedral": "Q1152972",
+  "file": "22362072fe5d4bd08ea78e89df4b3e4c.glb",
+  "zenodo": 10387912,
+  "title": "Svetitskhoveli Cathedral, Mtskheta, Georgia",
+  "part": "Whole exterior and walled grounds",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Aerial photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "bumbeishvili",
+  "cam": [
+   0.7,
+   0.45,
+   0.75
+  ]
+ },
+ {
+  "id": "bagrati",
+  "cathedral": "Q37222",
+  "file": "22eca37164f646d9b10bec4d330a5b46.glb",
+  "zenodo": 10317720,
+  "title": "Bagrati Cathedral",
+  "part": "Whole exterior and hilltop",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Aerial photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "bumbeishvili",
+  "cam": [
+   0.7,
+   0.45,
+   0.7
+  ]
+ },
+ {
+  "id": "tbilisi-holy-trinity",
+  "cathedral": "Q36996",
+  "file": "f817d73d6cc7425685ec08dcf984374e.glb",
+  "zenodo": 10303142,
+  "title": "Holy Trinity Cathedral of Tbilisi (LQ)",
+  "part": "Whole exterior",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Drone photogrammetry, 500 photos (DJI Phantom 4 Pro, Metashape)",
+  "method_stated": true,
+  "creator": "Badri Gogia",
+  "cam": [
+   0.7,
+   0.35,
+   0.85
+  ],
+  "notes": "The creator labels this file a low-quality version."
+ },
+ {
+  "id": "tbilisi-portaitissa",
+  "cathedral": "Q56148505",
+  "file": "c35cc631e4b74111b9b4a9e698eb79dc.glb",
+  "zenodo": 10328358,
+  "title": "Cathedral of Panagia Portaitissa of Iberia",
+  "part": "Whole exterior and forecourt",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry",
+  "method_stated": true,
+  "creator": "bumbeishvili",
+  "cam": [
+   0.7,
+   0.35,
+   0.75
+  ]
+ },
+ {
+  "id": "adelaide-st-peters",
+  "cathedral": "Q2918618",
+  "file": "fb2cf610d0e44cb6a8eb29d7b320374e.glb",
+  "zenodo": 10343493,
+  "title": "St Peter's Cathedral, North Adelaide",
+  "part": "Whole exterior",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 573 photos (Sony A6400)",
+  "method_stated": true,
+  "creator": "Alexei MKLT",
+  "cam": [
+   0.35,
+   0.2,
+   0.8
+  ],
+  "notes": "Roof surfaces are rougher than the walls."
+ },
+ {
+  "id": "pskov-st-john-baptist",
+  "cathedral": "oc-pskov-st-john-baptist",
+  "file": "0a403a2125304e3cb127ef7d845fa534.glb",
+  "zenodo": 10333783,
+  "title": "St. John the Baptist Cathedral, Pskov, Russia",
+  "part": "Whole exterior",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry",
+  "method_stated": true,
+  "creator": "Mikhail Volkov",
+  "cam": [
+   0.7,
+   0.35,
+   0.85
+  ]
+ },
+ {
+  "id": "london-st-pauls-interior",
+  "cathedral": "Q173882",
+  "file": "21e41040c4ca45c7b134aa768b5c993b.glb",
+  "zenodo": 10242150,
+  "title": "St Paul's Cathedral",
+  "part": "Interior: nave, transepts, dome and choir",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, photos taken August 2019 (Metashape)",
+  "method_stated": true,
+  "creator": "artfletch",
+  "cam": [
+   0.5,
+   0.3,
+   0.75
+  ],
+  "notes": "The creator calls it a rough scan.",
+  "walk": {
+   "eye": [
+    0.25,
+    0.16,
+    0
+   ],
+   "az": -1.571,
+   "pitch": 0.04
+  }
+ },
+ {
+  "id": "caratinga",
+  "cathedral": "Q18482381",
+  "file": "1cc205942a1f4adeaa157750c70ef23c.glb",
+  "zenodo": 10229317,
+  "title": "Catedral Caratinga MG",
+  "part": "Whole exterior and town square",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Aerial photogrammetry, 76 photos (Phantom 4 Pro, Photoscan)",
+  "method_stated": true,
+  "creator": "Marcos Vinicius",
+  "cam": [
+   0.7,
+   0.5,
+   0.75
+  ],
+  "notes": "The creator describes the quality as low to medium. Palm crowns float free of their trunks."
+ },
+ {
+  "id": "pryluky-holy-nativity",
+  "cathedral": "oc-pryluky-holy-nativity",
+  "file": "29200ef8b067404592507ad8251c8b63.glb",
+  "zenodo": 10289555,
+  "title": "Cathedral of the Holy Nativity in Pryluky",
+  "part": "Whole exterior",
+  "view": "exterior",
+  "coverage": "architectural_model",
+  "basis": "modelled",
+  "method": "Modelled over smartphone photogrammetry for a virtual tour of Pryluky Fortress",
+  "method_stated": true,
+  "creator": "DaPix73",
+  "cam": [
+   0.7,
+   0.35,
+   0.85
+  ]
+ },
+ {
+  "id": "bengaluru-st-marks",
+  "cathedral": "Q19898479",
+  "file": "1e5a733b84614725b5db99abf2e373f2.glb",
+  "zenodo": 10353669,
+  "title": "St Marks Cathedral Bengaluru Bangalore",
+  "part": "Whole exterior",
+  "view": "exterior",
+  "coverage": "architectural_model",
+  "basis": "modelled",
+  "method": "Modelled by hand in Blender over about three years",
+  "method_stated": true,
+  "creator": "prabindh",
+  "cam": [
+   0.7,
+   0.45,
+   0.75
+  ]
+ },
+ {
+  "id": "port-of-spain-holy-trinity",
+  "cathedral": "Q16844445",
+  "file": "8c83d90b70064f5a9a8480bc1298d560.glb",
+  "zenodo": 10270427,
+  "title": "Holy Trinity Cathedral, Port of Spain",
+  "part": "Tower and one side",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Coloured point cloud; capture method not stated",
+  "method_stated": false,
+  "creator": "Josh Lu",
+  "cam": [
+   0.0,
+   0.1,
+   0.8
+  ]
+ },
+ {
+  "id": "nantes-facade",
+  "cathedral": "Q1423005",
+  "file": "ebc65eea067b46f9b29904c37c33ec1c.glb",
+  "zenodo": 10295880,
+  "title": "Cathédrale de Nantes (France)",
+  "part": "West façade",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "Sakado",
+  "cam": [
+   0.0,
+   0.03,
+   0.85
+  ],
+  "notes": "Published the day after the fire of 18 July 2020."
+ },
+ {
+  "id": "lleida-seu-vella-portal",
+  "cathedral": "Q2204013",
+  "file": "7a4db9e071914c51a16fd67aa9990ec3.glb",
+  "zenodo": 10218934,
+  "title": "The Cathedral of St. Mary of La Seu Vella",
+  "part": "One portal",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Terrestrial photogrammetry, collected by Calidos, from Open Heritage 3D",
+  "method_stated": true,
+  "creator": "Fovea",
+  "licence": [
+   "CC BY-SA 2.5",
+   "https://creativecommons.org/licenses/by-sa/2.5/",
+   "cc_by_sa",
+   "CC Attribution-ShareAlike"
+  ],
+  "cam": [
+   0.0,
+   0.03,
+   0.8
+  ],
+  "notes": "The title names the whole cathedral; the model covers one portal. Zenodo states licence version 2.5; Sketchfab states no version."
+ },
+ {
+  "id": "rouen-portals",
+  "cathedral": "Q476516",
+  "file": "6bef65b1c17741e49cbaa8240ac3ec74.glb",
+  "zenodo": 10331617,
+  "title": "Cathedral Notre-Dame at Rouen",
+  "part": "West portals",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 42 smartphone photos (Photoscan)",
+  "method_stated": true,
+  "creator": "Lionel",
+  "cam": [
+   4.2,
+   0.2,
+   0.8
+  ]
+ },
+ {
+  "id": "digne-portal",
+  "cathedral": "Q2942267",
+  "file": "ae180e0b87134a39a57e38d61018c48d.glb",
+  "zenodo": 10303854,
+  "title": "Cathédrale Saint-Jérôme - Digne-les-Bains",
+  "part": "Main portal",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 62 photos (Photoscan)",
+  "method_stated": true,
+  "creator": "Victor Zug",
+  "cam": [
+   0.0,
+   0.05,
+   0.8
+  ]
+ },
+ {
+  "id": "embrun-porch",
+  "cathedral": "Q934764",
+  "file": "7c5831f6f49248eba0fd712b8706b7af.glb",
+  "zenodo": 10359422,
+  "title": "Cathédrale Notre-Dame d'Embrun - Hautes-Alpes",
+  "part": "Porch",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 108 photos",
+  "method_stated": true,
+  "creator": "Victor Zug",
+  "cam": [
+   0.0,
+   0.05,
+   0.8
+  ]
+ },
+ {
+  "id": "letterkenny-entrance",
+  "cathedral": "Q2942300",
+  "file": "8dc74845a49b4e25ae763fd8b2593c54.glb",
+  "zenodo": 10333260,
+  "title": "Letterkenny Cathedral of St Eunan and St Columba",
+  "part": "Side entrance",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry (RealityCapture)",
+  "method_stated": true,
+  "creator": "jurandm",
+  "cam": [
+   0.0,
+   0.05,
+   0.8
+  ]
+ },
+ {
+  "id": "terni-chapel",
+  "cathedral": "Q2942831",
+  "file": "63dbe60de24445b8a0d94b421c334320.glb",
+  "zenodo": 10268881,
+  "title": "Treni Cathedral",
+  "part": "One chapel",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Phone photogrammetry (Scaniverse)",
+  "method_stated": true,
+  "creator": "Artur Coelho",
+  "cam": [
+   0.0,
+   0.05,
+   0.8
+  ],
+  "notes": "The source title reads \"Treni\". It is matched to Terni, Italy, as a likely misspelling.",
+  "walk": {
+   "eye": [
+    0,
+    0.45,
+    0.45
+   ],
+   "az": 3.142,
+   "pitch": 0.05
+  }
+ },
+ {
+  "id": "zagreb-portal",
+  "cathedral": "Q312220",
+  "file": "827a80ec7d90434c94f4fc99293d0938.glb",
+  "zenodo": 10388737,
+  "title": "Zagreb Cathedral facade, Croatia",
+  "part": "Main portal and rose window",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, over 200 photos (ContextCapture)",
+  "method_stated": true,
+  "creator": "HoangHiepVu",
+  "cam": [
+   5.7,
+   0.1,
+   0.85
+  ],
+  "notes": "Published without colour textures, in 2016, before the 2020 earthquake."
+ },
+ {
+  "id": "uzes-facade",
+  "cathedral": "Q2315733",
+  "file": "b6fb1b51ca6a408aa24c0d3cc5d002c0.glb",
+  "zenodo": 10220262,
+  "title": "Façade Cathédrale d'Uzès",
+  "part": "Façade",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry (3DF Zephyr)",
+  "method_stated": true,
+  "creator": "Sensation360",
+  "cam": [
+   5.75,
+   0.1,
+   0.8
+  ]
+ },
+ {
+  "id": "calicut-csi",
+  "cathedral": "Q117846047",
+  "file": "9542986efe52453dba1d80f665bb7bd6.las",
+  "title": "CSI Cathedral - LiDAR Scan",
+  "part": "Whole building, inside and outside",
+  "view": "both",
+  "coverage": "complete_scan",
+  "basis": "measured",
+  "method": "Laser scan from over 70 positions inside and out (Leica BLK360)",
+  "method_stated": true,
+  "creator": "Sam Exeeson",
+  "cam": [
+   0.7,
+   0.35
+  ],
+  "metres": true,
+  "notes": "The creator thinned the scan to one point every 4 cm. Its scale comes from the scanner and hasn't been checked independently.",
+  "walk": {
+   "eye": [
+    0.046,
+    0.17,
+    -0.05
+   ],
+   "az": 0,
+   "pitch": 0.05
+  }
+ },
+ {
+  "id": "dunedin-st-josephs",
+  "cathedral": "Q1525638",
+  "file": "75a3fc44bc574e0dbd76aae4be300e33.glb",
+  "title": "Inside Cathedral St Josephs Dunedin",
+  "part": "Interior: nave, aisles and sanctuary",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "MM",
+  "cam": [
+   0.6,
+   0.3
+  ],
+  "walk": {
+   "eye": [
+    0.28,
+    0.2,
+    0.23
+   ],
+   "az": 4.03,
+   "pitch": 0.05
+  }
+ },
+ {
+  "id": "wells-chapter-house",
+  "cathedral": "Q519614",
+  "file": "4719a89291f94a21a0d781b181a73934.glb",
+  "title": "The Chapter House, Wells Cathedral",
+  "part": "Chapter house",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry",
+  "method_stated": true,
+  "creator": "Scannerian1",
+  "cam": [
+   0.6,
+   0.3
+  ],
+  "up": [
+   -0.94,
+   0.02,
+   -0.34
+  ],
+  "notes": "Published lying on its side. Levelled here.",
+  "walk": {
+   "eye": [
+    0.27,
+    0.22,
+    0.27
+   ],
+   "az": -2.356,
+   "pitch": 0.28
+  }
+ },
+ {
+  "id": "norwich-cloister",
+  "cathedral": "Q768692",
+  "file": "8c05d84a6b894eba89f618b5cb74b1f7.glb",
+  "title": "Norwich Cathedral Cloisters South Wing",
+  "part": "South walk of the cloister",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "theblackarrows",
+  "cam": [
+   0.5,
+   0.3
+  ],
+  "walk": {
+   "eye": [
+    0.3,
+    0.3,
+    0
+   ],
+   "az": -1.571,
+   "pitch": 0.03
+  }
+ },
+ {
+  "id": "lleida-seu-vella-cloister",
+  "cathedral": "Q2204013",
+  "file": "1cc3992c28c84f459554dfdef8444026.glb",
+  "zenodo": 10282140,
+  "title": "Cloister Cathedral of St. Mary of La Seu Vella",
+  "part": "Whole cloister, four walks and garden",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Terrestrial photogrammetry, collected by Calidos, from Open Heritage 3D",
+  "method_stated": true,
+  "creator": "Fovea",
+  "cam": [
+   0.7,
+   0.5
+  ],
+  "licence": [
+   "CC BY-SA 2.5",
+   "https://creativecommons.org/licenses/by-sa/2.5/",
+   "cc_by_sa",
+   "CC Attribution-ShareAlike"
+  ],
+  "notes": "Zenodo states licence version 2.5; Sketchfab states no version.",
+  "walk": {
+   "eye": [
+    -0.3,
+    0.3,
+    -0.4
+   ],
+   "az": 1.571,
+   "pitch": 0.03
+  }
+ },
+ {
+  "id": "beauvais-chapel",
+  "cathedral": "Q513300",
+  "file": "939ab33fef8c421888dbe7eba15ff1fc.glb",
+  "zenodo": 10232192,
+  "title": "Vault, Beauvais cathedral, France",
+  "part": "Sainte-Angadrême chapel",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "Zoilo",
+  "cam": [
+   0.7,
+   0.15
+  ],
+  "walk": {
+   "eye": [
+    -0.15,
+    0.25,
+    -0.15
+   ],
+   "az": 0.75,
+   "pitch": 0.35
+  }
+ },
+ {
+  "id": "valladolid-mudejar-vaults",
+  "cathedral": "Q2722123",
+  "file": "9323c44a70394da2a351b9d8c3d8070d.glb",
+  "zenodo": 10335357,
+  "title": "Mudejar vaults (high poly), Valladolid Cathedral",
+  "part": "Chapel of San Llorente, vaults",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "Zoilo",
+  "cam": [
+   0.7,
+   0.35
+  ],
+  "notes": "Now part of the cathedral museum.",
+  "walk": {
+   "eye": [
+    0,
+    0.05,
+    -0.33
+   ],
+   "az": 0,
+   "pitch": 0.55
+  }
+ },
+ {
+  "id": "lleida-cloister-garden-scan",
+  "cathedral": "Q2204013",
+  "file": "fccfcc3fe7194562b9cecc59069f04b0.ply",
+  "title": "Claustre de la Seu Vella de Lleida",
+  "part": "Cloister garden and window arcades",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Coloured point cloud, 7.1 million points; scanner not stated",
+  "method_stated": false,
+  "creator": "Giravolt",
+  "cam": [
+   0.7,
+   0.6
+  ],
+  "metres": true,
+  "notes": "Scale comes from the scan file and hasn't been checked independently.",
+  "walk": {
+   "eye": [
+    -0.3,
+    0.2,
+    0
+   ],
+   "az": 1.571,
+   "pitch": 0.05
+  }
+ },
+ {
+  "id": "alba-iulia-lazo-chapel",
+  "cathedral": "Q248589",
+  "file": "c15ae853c1fe4bd299d9bb9b518e299f.glb",
+  "zenodo": 10357873,
+  "title": "Roman Catholic Cathedral_Lazo Chapel (interior)",
+  "part": "Lázó Chapel, interior",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "Calin Suteu",
+  "cam": [
+   0.7,
+   0.3
+  ],
+  "walk": {
+   "eye": [
+    0.35,
+    0.3,
+    0.25
+   ],
+   "az": -2,
+   "pitch": 0.15
+  }
+ },
+ {
+  "id": "roda-crypt",
+  "cathedral": "Q605621",
+  "file": "723e7522c0794f1c947156e4e1563298.glb",
+  "title": "Crypt in Roda d’Isábena",
+  "part": "Painted crypt",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "albertsierra",
+  "cam": [
+   0.15,
+   0.15
+  ],
+  "walk": {
+   "eye": [
+    0,
+    0.35,
+    0.45
+   ],
+   "az": 3.142,
+   "pitch": 0
+  }
+ },
+ {
+  "id": "brixen-cloister",
+  "cathedral": "Q921416",
+  "file": "ae853bd0acb74d1dbb8c30ba016e618b.glb",
+  "title": "Chiostro di Bressanone/Brixen",
+  "part": "Painted bays of the cloister",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "archeologya",
+  "cam": [
+   3.84,
+   0.35
+  ],
+  "walk": {
+   "eye": [
+    -0.1,
+    0.35,
+    0.2
+   ],
+   "az": 2.7,
+   "pitch": 0.15
+  }
+ },
+ {
+  "id": "senlis-chapel-vault",
+  "cathedral": "Q1736217",
+  "file": "461c7770fad34ae09377f9d267bcdeb6.glb",
+  "title": "Vault, Senlis Cathedral, France",
+  "part": "Chapel vault and window",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, judged from the mesh",
+  "method_stated": false,
+  "creator": "Zoilo",
+  "cam": [
+   3.6,
+   0.15
+  ],
+  "walk": {
+   "eye": [
+    -0.1,
+    0.2,
+    0.15
+   ],
+   "az": 3.142,
+   "pitch": 0.45
+  }
+ },
+ {
+  "id": "gloucester-cloister",
+  "cathedral": "Q262500",
+  "file": "b040eef48da64a418dc5cca1df34335a.glb",
+  "zenodo": 10304722,
+  "title": "Part of the Cloister in Gloucester Cathedral",
+  "part": "One bay of the cloister",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 150 photos (3DF Zephyr)",
+  "method_stated": true,
+  "creator": "Photosbykev",
+  "cam": [
+   1.4,
+   0.05
+  ],
+  "up": [
+   -0.439,
+   0.898,
+   0.0
+  ],
+  "notes": "Published tilted. Levelled here."
+ },
+ {
+  "id": "gloucester-cloister-vault",
+  "cathedral": "Q262500",
+  "file": "0628b1c8d90f43e09478398302b13b58.glb",
+  "zenodo": 10322925,
+  "title": "Cloister Roof at Gloucester Cathedral",
+  "part": "Fan vault of the cloister, detail",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 50 photos",
+  "method_stated": true,
+  "creator": "Photosbykev",
+  "cam": [
+   0.0,
+   0.03
+  ]
+ },
+ {
+  "id": "salamanca-dome",
+  "cathedral": "Q3047420",
+  "file": "55cf51ff3e694b45b23a13958a1888fd.glb",
+  "zenodo": 10231973,
+  "title": "Fotogrametría cúpula catedral vieja de Salamanca",
+  "part": "Crossing dome, outside",
+  "view": "exterior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry",
+  "method_stated": true,
+  "creator": "xabiereguileor",
+  "cam": [
+   0.5,
+   0.2
+  ],
+  "notes": "The creator describes this as a lighter demonstration of a larger model."
+ },
+ {
+  "id": "konstanz-mauritius-rotunda",
+  "cathedral": "Q427812",
+  "file": "1e0a618e12fd42e8a4edc3946238d770.glb",
+  "zenodo": 10348163,
+  "title": "Mauritiusrotunde in Konstanz Cathedral",
+  "part": "Shrine in the Mauritius rotunda",
+  "view": "interior",
+  "coverage": "partial_scan",
+  "basis": "measured",
+  "method": "Photogrammetry, 593 photos (Pix4D)",
+  "method_stated": true,
+  "creator": "Ken Varner",
+  "cam": [
+   0.3,
+   0.2
+  ]
+ }
+]

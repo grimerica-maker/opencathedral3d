@@ -1,0 +1,14 @@
+node_modules
+.next
+web/public/cesium
+data/blobs
+originals
+check
+preview
+__pycache__
+.pytest_cache
+*.tsbuildinfo
+.env*
+web/public/m
+.vercel
+.pip*

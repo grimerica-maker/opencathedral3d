@@ -1,0 +1,22 @@
+# Runs by hand only. Add a DATABASE_URL secret first, then a schedule such as cron "17 5 * * 1" for weekly.
+name: Discover new cathedral material
+on:
+  workflow_dispatch: {}
+permissions: { contents: write }
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { DATABASE_URL: "${{ secrets.DATABASE_URL }}", EUROPEANA_API_KEY: "${{ secrets.EUROPEANA_API_KEY }}", OC3D_GITHUB_TOKEN: "${{ github.token }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - run: pip install requests "psycopg[binary]" boto3
+      - run: python -m oc3d.discover
+        working-directory: pipeline
+      - run: python -m oc3d.snapshot
+        working-directory: pipeline
+      - run: |
+          git config user.name "opencathedral3d-bot" && git config user.email "bot@users.noreply.github.com"
+          git add web/data && (git diff --cached --quiet || (git commit -m "Update catalogue snapshot" && git push))

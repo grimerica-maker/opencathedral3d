@@ -1,0 +1,8 @@
+# Database and S3-compatible storage for running everything on one machine.
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment: { POSTGRES_USER: oc3d, POSTGRES_PASSWORD: oc3d, POSTGRES_DB: opencathedral3d }
+    ports: ["5433:5432"]
+    volumes: ["db:/var/lib/postgresql/data", "./db/schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro"]
+volumes: { db: {} }

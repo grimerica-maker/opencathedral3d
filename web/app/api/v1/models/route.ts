@@ -1,0 +1,3 @@
+import { models } from '@/lib/data'; import { json } from '@/lib/api'; import { pub } from '@/lib/public';
+export async function GET(req: Request) { const u = new URL(req.url), g = (k: string) => u.searchParams.get(k); const r = models().filter(m => (!g('licence') || m.rights === g('licence')) && (!g('basis') || m.geometry_basis === g('basis')) && (!g('view') || m.view === g('view')) && (!g('cathedral') || m.cathedral_id === g('cathedral')) && (!g('format') || m.files.some(f => f.role === 'export' && f.format === g('format'))));
+  return json({ total: r.length, items: r.map(m => pub(u, m)) }); }

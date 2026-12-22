@@ -1,0 +1,2 @@
+import { candidates } from '@/lib/data'; import { json, page } from '@/lib/api';
+export async function GET(req: Request) { const u = new URL(req.url), g = (k: string) => u.searchParams.get(k), { limit, offset } = page(u); const r = candidates().filter(c => (!g('status') || c.status === g('status')) && (!g('source') || c.source === g('source')) && (!g('rights') || c.rights === g('rights'))); return json({ total: r.length, limit, offset, items: r.slice(offset, offset + limit) }); }

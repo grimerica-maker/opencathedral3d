@@ -1,0 +1,13 @@
+numpy
+pillow
+scipy
+trimesh
+bpy
+open3d
+laspy[lazrs]
+pye57
+usd-core
+psycopg[binary]
+boto3
+requests
+pytest

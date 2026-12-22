@@ -1,0 +1,1 @@
+{"name":"oc3d-mesh","private":true,"type":"module","dependencies":{"@gltf-transform/core":"*","@gltf-transform/extensions":"*","@gltf-transform/functions":"*","meshoptimizer":"*","sharp":"*","draco3dgltf":"*","three":"*","playwright-core":"*"}}

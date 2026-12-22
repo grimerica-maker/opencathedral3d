@@ -1,0 +1,136 @@
+{
+ "status": "proposed, not downloaded",
+ "sketchfab": {
+  "interior": [
+   {
+    "uid": "349fec4cdb4a42d38e59e3907e7a8e86",
+    "glb_bytes": 66145348
+   },
+   {
+    "uid": "c531b76c1c4448f4842531b22b935bef",
+    "glb_bytes": 48823912
+   },
+   {
+    "uid": "2c3c1cc7f50b4d54befb89d4f9a41b61",
+    "glb_bytes": 52595864
+   },
+   {
+    "uid": "effd6d20d245467690f3e8cf9fbe0af0",
+    "glb_bytes": 59703848
+   },
+   {
+    "uid": "14346552b57d43e39552d20002038329",
+    "glb_bytes": 84477544
+   },
+   {
+    "uid": "2a7250f7c0d949caa9428c2e1616d1b8",
+    "glb_bytes": 66582516
+   },
+   {
+    "uid": "445a83e3aa4f4d33a4a46aa3061f2072",
+    "glb_bytes": 40275484
+   },
+   {
+    "uid": "159a602f75fb4721b4d144b2a11603a2",
+    "glb_bytes": 55927848
+   },
+   {
+    "uid": "239114b623ff478aab42b149c75fb62f",
+    "glb_bytes": 48622436
+   },
+   {
+    "uid": "879d6d3366914647a26f8d4f6f1f6f03",
+    "glb_bytes": 36969148
+   }
+  ],
+  "exterior": [
+   {
+    "uid": "8446e9418b934006875fbc0126ec9319",
+    "glb_bytes": 43666908
+   },
+   {
+    "uid": "3355e1112132487bb0e2ed25fa3130e5",
+    "glb_bytes": 309812440
+   },
+   {
+    "uid": "853fbbef97d646cd805adc4f4fcf2f4b",
+    "glb_bytes": 95373520
+   },
+   {
+    "uid": "b47727cc1f794a228921e27d84c97129",
+    "glb_bytes": 281548616
+   },
+   {
+    "uid": "0d7700f4d23a40a281d2cdabbc473cbb",
+    "glb_bytes": 151663564
+   },
+   {
+    "uid": "006f2f7f5f1049b1a244663274415f2c",
+    "glb_bytes": 120100732
+   },
+   {
+    "uid": "3716b9b1cb6b47f38799264eb8b60f18",
+    "glb_bytes": 104530272
+   },
+   {
+    "uid": "92963e39f3bc46e1820de87ad48f5997",
+    "glb_bytes": 280692644
+   },
+   {
+    "uid": "3e83a2bf33e94681a03a4be964a7516c",
+    "glb_bytes": 65906020
+   },
+   {
+    "uid": "e5b3043994e648a2a7b49fdd37de74ce",
+    "glb_bytes": 98278840
+   },
+   {
+    "uid": "e5e99c5296d1465299b35c47286feda8",
+    "glb_bytes": 108787584
+   },
+   {
+    "uid": "4d04e25663844864b9c36ae0b15967da",
+    "glb_bytes": 124727540
+   },
+   {
+    "uid": "07eb9b534fdc40b2b7b62da4732709a5",
+    "glb_bytes": 177845216
+   },
+   {
+    "uid": "cc537e0aac3d48c68c5d2dfabe33736c",
+    "glb_bytes": 31418220
+   },
+   {
+    "uid": "5be9d9967e784549bd363b326b90da7b",
+    "glb_bytes": 207852824
+   },
+   {
+    "uid": "10f52d9bbbee458e9be5f54c92580c56",
+    "glb_bytes": 128548284
+   }
+  ]
+ },
+ "ads": {
+  "licence": "CC BY 4.0, read on each collection page",
+  "collections": {
+   "Lincoln": 1004491,
+   "Wells": 1004488,
+   "Gloucester": 1004534,
+   "Ely": 1004515,
+   "Westminster Abbey": 1004433
+  },
+  "licence_not_read_yet": [
+   "Exeter 10.5284/1091407",
+   "Chester 10.5284/1091404"
+  ],
+  "excluded_non_commercial": {
+   "Norwich": 1004190
+  },
+  "first_batch_point_clouds_mb": {
+   "Ely Lady Chapel LC1-LC5": 708,
+   "Ely choir C1-C9": 735,
+   "Wells nave C11-C20": 488
+  },
+  "untested": "whether neighbouring bays share one coordinate system"
+ }
+}

@@ -1,0 +1,7 @@
+'use client';
+import { useRef, useState } from 'react'; import Viewer, { type Cam } from './Viewer';
+export type Opt = { id: string; name: string; part: string; src: string; cam: [number, number]; facts: [string, string][] };
+export default function Compare({ opts, a, b }: { opts: Opt[]; a: string; b: string }) { const [x, setX] = useState(a), [y, setY] = useState(b), [lock, setLock] = useState(true), sync = useRef<{ from: string; cam: Cam } | null>(null), A = opts.find(o => o.id === x)!, B = opts.find(o => o.id === y)!;
+  const pick = (v: string, set: (s: string) => void, l: string) => <label>{l}<select value={v} onChange={e => { sync.current = null; set(e.target.value); }}>{opts.map(o => <option key={o.id} value={o.id}>{o.name}: {o.part}</option>)}</select></label>;
+  return <><div className="wrap filters">{pick(x, setX, 'Left')}{pick(y, setY, 'Right')}<label>View<button className="btn q" aria-pressed={lock} onClick={() => setLock(!lock)}>{lock ? 'Turning together' : 'Turning separately'}</button></label></div><div className="cmp">{[A, B].map((o, i) => <Viewer key={i + o.id + lock} name={i + o.id} src={o.src} cam={o.cam} sync={lock ? sync : undefined} label={o.name} />)}</div>
+    <div className="wrap sec tablewrap"><table><thead><tr><th></th><th>{A.name}</th><th>{B.name}</th></tr></thead><tbody>{A.facts.map(([k, v], i) => <tr key={k}><th>{k}</th><td>{v}</td><td>{B.facts[i][1]}</td></tr>)}</tbody></table><p className="small mute" style={{ marginTop: 14 }}>Models are drawn at the same size on screen. Their real sizes aren’t verified.</p></div></>; }
